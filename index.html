@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071b30"><meta name="description" content="أثَر منصة تربوية تجريبية تربط الموقف اليومي بمهارات الطفل وخطوات الدعم ومتابعة الأثر."><meta name="color-scheme" content="dark"><title>أثَر | من الموقف إلى الأثر – نسخة الهاكاثون</title>
+<style>
+:root{--bg:#06182b;--panel:#0d2940;--panel2:#10354c;--teal:#22d6c5;--cyan:#65e9ed;--white:#f3fbff;--muted:#a9c4d1;--gold:#ffd879;--line:#24516a;--glow:0 0 35px #22d6c533}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% 0%,#10465a 0,transparent 38%),radial-gradient(ellipse at 5% 40%,#102b4b 0,transparent 35%),var(--bg);color:var(--white);font-family:Tahoma,Arial,sans-serif;min-height:100vh}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;color:inherit}.shell{max-width:1200px;margin:auto;padding:22px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:16px;background:linear-gradient(145deg,var(--cyan),#0aa99e);display:grid;place-items:center;color:#052536;font-size:26px;box-shadow:var(--glow)}h1{font-size:25px;margin:0}.sub{color:var(--muted);font-size:13px;margin-top:5px}.pill{border:1px solid #2a6477;background:#0c2a40;border-radius:99px;padding:9px 14px;color:var(--cyan);font-size:13px}.nav{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}.nav button,.btn{background:#12364d;border:1px solid #28546b;border-radius:13px;padding:11px 15px;transition:.25s}.nav button:hover,.btn:hover,.tile:hover{transform:translateY(-3px);border-color:var(--teal);box-shadow:var(--glow)}.nav button.active,.primary{background:linear-gradient(120deg,#18bcae,#51e0d6);color:#032431;border:0;font-weight:bold}.view{display:none;animation:rise .35s ease}.view.active{display:block}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}.hero{border:1px solid #246078;border-radius:28px;padding:clamp(22px,5vw,48px);background:linear-gradient(115deg,#0d3148ed,#0b243bd9 60%,#0e4a55);box-shadow:var(--glow);position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:#25dfcf19;filter:blur(5px);left:-65px;top:-90px}.eyebrow{color:var(--teal);font-size:13px;letter-spacing:1px}.hero h2{font-size:clamp(27px,5vw,45px);line-height:1.45;max-width:700px;margin:15px 0}.hero p{color:#c2d9e3;line-height:1.9;max-width:700px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.stats,.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:18px 0}.card,.tile{background:linear-gradient(145deg,#10334a,#0a263c);border:1px solid #214d64;border-radius:20px;padding:19px;box-shadow:0 12px 30px #0002}.stat strong{display:block;font-size:27px;color:var(--teal);margin:8px 0}.muted{color:var(--muted);font-size:13px;line-height:1.8}.tile{cursor:pointer;transition:.25s;min-height:140px}.tile .ico{font-size:27px}.tile h3{margin:12px 0 6px}.section-title{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:26px 0 12px}.section-title h2{margin:0}.panel{background:linear-gradient(145deg,#0d2b42,#092237);border:1px solid var(--line);border-radius:24px;padding:22px;margin:16px 0}.mirror{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}.emotion-stage{min-height:390px;border-radius:24px;background:radial-gradient(circle at center,var(--emotion,#20c9c2) 0,#0d5262 22%,#0b2b43 68%,#081c31 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;transition:background .5s;box-shadow:inset 0 0 55px #8fffff22,0 0 40px #1bdac52a}.emotion-stage:before,.emotion-stage:after{content:"";position:absolute;border:1px solid #b8ffff30;border-radius:50%;width:230px;height:230px;animation:pulse 4s infinite}.emotion-stage:after{width:310px;height:310px;animation-delay:1s}@keyframes pulse{50%{transform:scale(1.15);opacity:.2}}.face{font-size:82px;z-index:1;filter:drop-shadow(0 0 20px #fff6)}.emotion-name{font-size:26px;font-weight:bold;z-index:1;margin:14px}.emotion-note{z-index:1;color:#e4ffff}.emotion-list{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.emotion{background:#102f46;border:1px solid #2c566c;border-radius:14px;padding:13px;text-align:right;transition:.2s}.emotion.selected{border-color:var(--teal);background:#0c575d;box-shadow:var(--glow)}.emotion span{font-size:22px;margin-left:8px}.range{width:100%;accent-color:var(--teal);margin:22px 0}.field{width:100%;background:#061d30;border:1px solid #31566a;color:white;border-radius:12px;padding:12px;margin:7px 0 13px}textarea.field{min-height:90px}.game-area{min-height:230px;background:#071e32;border:1px dashed #2c6c7c;border-radius:18px;padding:18px;margin:14px 0}.choice{display:inline-block;background:#16445a;border:1px solid #367084;border-radius:13px;padding:13px;margin:6px;cursor:pointer}.choice:hover{background:#116c6c}.progress{height:9px;border-radius:99px;background:#183c50;overflow:hidden;margin:12px 0}.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--gold));transition:.4s}.notice{color:#b9d4df;font-size:13px;line-height:1.8}.badge{display:inline-block;color:#092433;background:var(--gold);padding:5px 10px;border-radius:99px;font-size:12px}.hidden{display:none!important}.list{display:grid;gap:9px}.row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:12px;border-bottom:1px solid #24465a}.chart{height:145px;display:flex;align-items:end;gap:10px;padding:10px}.bar{flex:1;background:linear-gradient(0deg,#0c9e9a,#65e9ed);border-radius:9px 9px 2px 2px;min-height:5px;position:relative}.bar small{position:absolute;bottom:-24px;right:0;left:0;text-align:center;color:var(--muted);font-size:10px}.footer{text-align:center;color:#7899a9;padding:35px 10px;font-size:12px}
+@media(max-width:760px){.mirror{grid-template-columns:1fr}.emotion-stage{min-height:280px}.shell{padding:14px}.nav{display:grid;grid-template-columns:repeat(3,1fr)}.nav button{font-size:12px;padding:10px 5px}.hero{padding:23px}}
+
+/* تطوير الهاكاثون: لوحة الأنماط ومؤشر الأثر */
+:root{--teal:#20d8c8;--cyan:#70f1ed}
+.feature-hero{background:linear-gradient(120deg,#103c50,#0b263d);border:1px solid #287184;border-radius:22px;padding:20px;margin:16px 0;box-shadow:var(--glow)}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:14px 0}
+.metric{background:#09253a;border:1px solid #28566b;border-radius:16px;padding:16px}
+.metric strong{display:block;color:var(--cyan);font-size:28px;margin:8px 0}
+.tag{display:inline-block;border:1px solid #2a7180;color:var(--cyan);border-radius:99px;padding:4px 9px;font-size:11px;margin:3px}
+.insight{border-right:3px solid var(--teal);background:#10344a;padding:14px;border-radius:12px;margin:9px 0;line-height:1.9}
+.good{color:#7ee6c5}.warn{color:#ffd879}.danger{color:#ffb0a6}
+.small-btn{padding:8px 11px;border-radius:10px;background:#16445a;border:1px solid #367084;margin:4px}
+.nav button{font-size:13px}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #70f1ed;outline-offset:3px}
+.field:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #70f1ed22}
+.panel h3,.card h3{line-height:1.6}
+.hero .eyebrow{font-weight:bold}
+@media(max-width:760px){.nav{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:1fr 1fr}}
+
+.rolebar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#0c2a40;border:1px solid #2a6477;border-radius:16px;padding:10px 14px;margin:0 0 12px;font-size:13px}.rolebar select{background:#061d30;color:#fff;border:1px solid #31566a;border-radius:10px;padding:7px 10px}.rolebar .btn{padding:7px 11px;font-size:12px}.demo-tag{background:var(--gold);color:#092433;border-radius:99px;padding:3px 9px;font-size:11px}.consent{position:fixed;inset:0;background:#031220e8;display:grid;place-items:center;z-index:50;padding:18px}.consent .card{max-width:520px;width:100%}.consent.hidden{display:none!important}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#18bcae;color:#032431;padding:11px 18px;border-radius:14px;font-weight:bold;z-index:60}
+
+/* تحسينات الاعتمادية والاختبار لنسخة الهاكاثون */
+:root{scroll-behavior:smooth}
+.notice-box{border:1px solid #3b7180;background:#0d3449;border-radius:15px;padding:13px 15px;margin:12px 0;line-height:1.85;color:#d9f4f5}
+.notice-box strong{color:var(--cyan)}
+button:disabled{opacity:.55;cursor:not-allowed;transform:none!important}
+@media(max-width:520px){.nav{grid-template-columns:repeat(2,minmax(0,1fr))}.rolebar{align-items:stretch}.rolebar label{width:100%}.rolebar select{max-width:100%}.emotion-list{grid-template-columns:1fr 1fr}.panel{padding:15px}}
+.notice-box{margin-top:14px;padding:13px 15px;border:1px solid #367084;border-radius:14px;background:#0b3046;color:#c8e5ec;line-height:1.9;font-size:13px}.btn:disabled,.choice:disabled{opacity:.55;cursor:not-allowed;transform:none!important}.skip-link{position:absolute;top:-60px;right:12px;background:#fff;color:#052536;padding:10px 14px;border-radius:10px;z-index:100}.skip-link:focus{top:12px}
+</style></head>
+<body><a class="skip-link" href="#mainContent">انتقل إلى المحتوى</a><div class="shell">
+<header class="top"><div class="brand"><div class="logo">أ</div><div><h1>أثَر</h1><div class="sub">من الموقف إلى الأثر · رحلة نمو الطفل</div></div></div><div class="pill">✦ مساحة آمنة للتعلّم والنمو · نسخة الهاكاثون</div></header>
+<div class="rolebar" id="rolebar"><label>الدور (عرض تجريبي): <select id="roleSel" onchange="setRole(this.value)"><option value="child">👧 الطفل</option><option value="parent" selected>👪 ولي الأمر</option><option value="teacher">🍎 المعلمة</option><option value="admin">🛡 المشرف</option></select></label><span id="childId" class="pill"></span><button class="btn" onclick="seedDemo()">تحميل بيانات تجريبية اصطناعية</button><button class="btn" onclick="clearDemo()">إزالة التجريبية</button><button class="btn" onclick="resetAthar()">🗑 حذف بيانات الطفل</button><button class="btn" onclick="showConsent()">الموافقة والخصوصية</button><span class="muted">نموذج يعمل محليًا على هذا الجهاز؛ الأدوار للعرض فقط وليست مصادقة خادمية.</span></div><nav class="nav" id="nav">
+<button class="active" data-view="home">⌂ الرئيسية</button><button data-view="mirror">◉ مرآة الموقف</button><button data-view="games">✧ عالم الألعاب</button><button data-view="finger">✦ بصمة أثَر</button><button data-view="bridge">⇄ جسر الأسرة والروضة</button><button data-view="engine">✧ محرك أثَر</button><button data-view="patterns">⌁ لوحة الأنماط</button><button data-view="impact">↗ مؤشر الأثر</button>
+</nav>
+<div class="consent hidden" id="consent"><div class="card"><h2>موافقة ولي الأمر</h2><p class="muted">تحفظ أثَر ما تسجّله على هذا الجهاز فقط، بمعرّف رمزي بدل اسم الطفل. لا نطلب بيانات شخصية، ولا نستخدم البيانات للإعلانات، ولا نصدر تشخيصًا أو مقارنة بين الأطفال. يمكنك الحذف في أي وقت.</p><label class="muted"><input type="checkbox" id="consentChk"> أوافق، بصفتي ولي الأمر، على حفظ السجلات محليًا على هذا الجهاز لاستخدامها في المتابعة التربوية.</label><div class="actions"><button class="btn primary" onclick="giveConsent()">موافق وأتابع</button><button class="btn" onclick="$('consent').classList.add('hidden')">لاحقًا (دون حفظ)</button></div></div></div><main id="mainContent">
+<section id="home" class="view active">
+<div class="hero"><div class="eyebrow">أهلًا بك في عالم أثَر</div><h2>كل موقف صغير… قد يصنع أثرًا كبيرًا 🌱</h2><p>منظومة تربوية تفاعلية تربط الموقف اليومي بالمهارة، وتقترح خطوة دعم قابلة للتجربة، ثم تساعد الأسرة والمعلمة على متابعة التغير بالملاحظة.</p><div class="actions"><button class="btn primary" onclick="show('mirror')">ابدأ من مرآة الموقف ←</button><button class="btn" onclick="show('engine')">جرّب محرك أثَر</button><button class="btn" onclick="show('games')">اكتشف الألعاب</button></div></div>
+<div class="stats"><div class="card stat">⭐ رصيد النجوم<strong id="stars">0</strong><span class="muted">نجمة مكتسبة</span></div><div class="card stat">🎮 الأنشطة المكتملة<strong id="completed">0</strong><span class="muted">نشاطًا</span></div><div class="card stat">◉ المواقف المسجلة<strong id="records">0</strong><span class="muted">موقفًا</span></div><div class="card stat">✦ مستوى الرحلة<strong id="level">1</strong><span class="muted">يتقدم بالتجربة</span></div></div>
+<div class="section-title"><h2>رحلتك في أثَر</h2><span class="muted">من الموقف إلى الدعم</span></div><div class="grid">
+<div class="tile" onclick="show('mirror')"><div class="ico">◉</div><h3>مرآة الموقف</h3><p class="muted">اختر الشعور الأقرب إليك وسجّل الموقف.</p></div><div class="tile" onclick="show('games')"><div class="ico">🎲</div><h3>عالم ألعاب أثَر</h3><p class="muted">ثماني تجارب قصيرة للتفكير والتعلّم.</p></div><div class="tile" onclick="show('finger')"><div class="ico">✦</div><h3>بصمة أثَر</h3><p class="muted">تابع الأنشطة والمهارات التي مارستها.</p></div><div class="tile" onclick="show('bridge')"><div class="ico">⇄</div><h3>جسر الأسرة والروضة</h3><p class="muted">ملاحظات وخطوات دعم مشتركة.</p></div></div>
+<div class="panel"><h3>رسالة اليوم 💠</h3><p id="daily" style="font-size:20px;color:var(--cyan)">كل محاولة جديدة فرصة للتعلّم، وخطوتك الصغيرة تستحق التقدير.</p></div></section>
+
+<section id="mirror" class="view"><div class="section-title"><div><div class="eyebrow">نرصد · نختار · نتأمل</div><h2>مرآة الموقف</h2></div><span class="badge">لا توجد إجابة خاطئة</span></div><div class="panel mirror"><div class="emotion-stage" id="stage"><div class="face" id="face">😊</div><div class="emotion-name" id="emotionName">السعادة</div><div class="emotion-note" id="emotionNote">مساحة مضيئة تعبّر عن اختيارك</div></div><div><h3>ما الشعور الأقرب لما تمر به؟</h3><p class="muted">اختر من القائمة أو حرّك المؤشر العمودي. يمكنك اختيار الشعور دون كتابة أو شرح.</p><input class="range" id="emotionRange" type="range" min="0" max="6" value="0" orient="vertical"><div class="emotion-list" id="emotionList"></div><label class="muted">الموقف (اختياري)</label><select class="field" id="situation"><option value="لعب جماعي">أثناء اللعب مع الآخرين</option><option value="انتقال">عند الانتقال من نشاط لآخر</option><option value="مهمة جديدة">عند تجربة مهمة جديدة</option><option value="انفصال">عند الابتعاد عن شخص مألوف</option><option value="انتظار">عند الانتظار أو مشاركة الأدوات</option><option value="عام">موقف آخر</option></select><label class="muted">كلمة أو ملاحظة (اختياري)</label><input class="field" id="mirrorNote" placeholder="يمكن ترك الحقل فارغًا"><button class="btn primary" onclick="saveEmotion()">احفظ اختياري ✦</button><div class="notice" id="mirrorMsg">اختيارك يساعدنا على تذكّر الموقف، ولا يُستخدم للتشخيص.</div></div></div></section>
+
+<section id="games" class="view"><div class="section-title"><div><div class="eyebrow">جرّب وتعلّم</div><h2>عالم ألعاب أثَر</h2></div><span class="badge">8 ألعاب تفاعلية</span></div><div class="grid" id="gameTiles"></div><div class="panel hidden" id="gamePanel"><div class="section-title"><h2 id="gameTitle">اللعبة</h2><button class="btn" onclick="closeGame()">إغلاق ×</button></div><p class="muted" id="gameDesc"></p><div class="progress"><i id="gameProgress"></i></div><div class="game-area" id="gameArea"></div><div id="gameFeedback" class="notice"></div></div></section>
+
+<section id="finger" class="view"><div class="eyebrow">نلاحظ التقدم دون أحكام</div><h2>بصمة أثَر</h2><div class="stats"><div class="card stat">🎯 أنشطة مكتملة<strong id="fCompleted">0</strong></div><div class="card stat">◉ مشاعر مسجلة<strong id="fEmotions">0</strong></div><div class="card stat">✦ نجوم<strong id="fStars">0</strong></div></div><div class="panel"><h3>المهارات التي مارسها الطفل</h3><div id="skills" class="grid"></div></div><div class="panel"><h3>سجل الرحلة</h3><div id="history" class="list"></div></div><div class="panel"><h3>مؤشر الأنشطة خلال آخر 7 سجلات</h3><div class="chart" id="chart"></div><p class="notice">هذا عرض وصفي لما تم تسجيله داخل المنصة، ولا يمثل تقييمًا تشخيصيًا أو حكمًا على قدرات الطفل.</p></div></section>
+
+<section id="bridge" class="view"><div class="eyebrow">نتشارك الملاحظة والدعم</div><h2>جسر الأسرة والروضة</h2><div class="panel"><h3>إضافة ملاحظة تربوية</h3><label class="muted">مصدر الملاحظة</label><select id="source" class="field"><option>الأسرة</option><option>المعلمة</option></select><label class="muted">السياق</label><select id="context" class="field"><option>اللعب الجماعي</option><option>وقت الانتقال</option><option>التعلم ومهمة جديدة</option><option>وقت الوجبة</option><option>التواصل مع الآخرين</option><option>أخرى</option></select><label class="muted">ما الذي تمت ملاحظته؟</label><textarea id="observation" class="field" placeholder="مثال: احتاج الطفل إلى تذكير بصري قبل الانتقال للنشاط التالي."></textarea><label class="muted">المهارة المستهدفة</label><select id="skillTarget" class="field"><option>التواصل</option><option>تنظيم الذات</option><option>حل المشكلات</option><option>المرونة والانتقال</option><option>المشاركة والتعاون</option><option>الاستقلالية</option><option>الانتباه والتذكر</option></select><button class="btn primary" onclick="addObservation()">حفظ الملاحظة</button></div><div class="panel"><h3>اتفاق دعم مشترك</h3><input class="field" id="goal" placeholder="هدف صغير نتفق عليه"><div class="grid"><div><label class="muted">خطوة في المنزل</label><textarea class="field" id="homeStep"></textarea></div><div><label class="muted">خطوة في الروضة</label><textarea class="field" id="schoolStep"></textarea></div></div><button class="btn primary" onclick="saveAgreement()">حفظ الاتفاق</button><div id="agreementOut" class="notice"></div></div><div class="panel"><h3>سجل الملاحظات</h3><div id="observations" class="list"></div></div></section>
+
+<section id="engine" class="view"><div class="section-title"><div><div class="eyebrow">محرك أثَر · من الوصف إلى خطوة قابلة للتجربة</div><h2>حلّل الموقف تربويًا</h2></div><span class="badge">تحليل سياقي قابل للتفسير</span></div>
+<div class="feature-hero"><h3>كيف يعمل محرك أثَر؟</h3><p class="muted">يعالج وصف الموقف محليًا عبر قواعد لغوية وسياقية واضحة، ويربط المؤشرات بمهارات محتملة، ثم يعرض سبب الترشيح وخطوات دعم مناسبة للعمر. لا يستخدم نموذجًا توليديًا ولا يرسل البيانات إلى خادم. النتائج اقتراحات أولية وليست تشخيصًا أو حكمًا على الطفل.</p></div>
+<div class="panel"><label class="muted">صف ما حدث بلغة وصفية، دون أوصاف ثابتة للطفل</label><textarea id="engineObservation" class="field" placeholder="مثال: عند انتهاء وقت اللعب، احتاج الطفل إلى تذكير متكرر قبل الانتقال إلى ترتيب الأدوات."></textarea>
+<label class="muted">السياق الأقرب</label><select class="field" id="engineContext"><option>اللعب الجماعي</option><option>الانتقال بين الأنشطة</option><option>مهمة جديدة</option><option>الانتظار ومشاركة الأدوات</option><option>التعبير عن الاحتياج</option><option>وقت الوجبة</option><option>سياق آخر</option></select>
+<label class="muted">ماذا حدث قبل الموقف؟ (اختياري)</label><input id="engineBefore" class="field" placeholder="مثال: انتهى وقت اللعب دون تنبيه مسبق">
+<label class="muted">كم مرة لوحظ الموقف؟</label><select id="engineFrequency" class="field"><option value="مرة واحدة">مرة واحدة</option><option value="مرتين أو ثلاثًا">مرتين أو ثلاثًا</option><option value="يتكرر في مواقف مختلفة">يتكرر في مواقف مختلفة</option></select>
+<label class="muted">الفئة العمرية</label><select class="field" id="age"><option value="3–4">3–4 سنوات</option><option value="4–5">4–5 سنوات</option><option value="5–6">5–6 سنوات</option></select>
+<label class="muted">المهارة المراد استكشافها</label><select class="field" id="engineSkill"><option value="auto">اقترح مهارة من وصف الموقف</option><option>التواصل</option><option>تنظيم الذات</option><option>حل المشكلات</option><option>المرونة</option><option>التعاون</option><option>الاستقلالية</option><option>الانتباه</option></select>
+<button class="btn primary" onclick="recommend()">حلّل الموقف واقترح مسارًا ✦</button><div id="recommendations" class="grid"></div></div>
+<div class="panel"><h3>ملاحظات تساعد على جودة التحليل</h3><p class="notice">اكتب ما شوهد أو سُمع تحديدًا، واذكر السياق وما سبق الموقف إن أمكن. تجنّب الاسم الكامل أو أي بيانات تعريفية. لا تُستخدم النتيجة لاتخاذ قرار تشخيصي أو حرمان الطفل من نشاط أو خدمة.</p></div></section>
+
+<section id="patterns" class="view">
+ <div class="section-title"><div><div class="eyebrow">نربط الملاحظات بالسياق والمهارة</div><h2>لوحة الأنماط</h2></div><span class="badge">قراءة وصفية غير تشخيصية</span></div>
+ <div class="feature-hero"><h3>من سجلات متفرقة إلى صورة تربوية أوضح</h3><p class="muted">تجمع اللوحة الملاحظات التي تسجلها الأسرة والمعلمة، وتبحث عن تكرار السياق أو المهارة. لا تستنتج حالة نفسية ولا تصنّف الطفل؛ بل تقترح أسئلة وخطوات للملاحظة والدعم.</p></div>
+ <div class="feature-grid"><div class="metric">إجمالي الملاحظات<strong id="pTotal">0</strong><span class="muted">من الأسرة والمعلمة</span></div><div class="metric">المهارات المرصودة<strong id="pSkills">0</strong><span class="muted">مهارات مختلفة</span></div><div class="metric">السياقات المتكررة<strong id="pContexts">0</strong><span class="muted">ظهرت مرتين فأكثر</span></div></div>
+ <div class="panel"><div class="section-title"><h3>ما الأنماط التي تظهر في السجلات؟</h3><button class="small-btn" onclick="renderPatterns()">تحديث</button></div><div id="patternResults"><p class="muted">أضف ملاحظتين أو أكثر لبدء ظهور الأنماط.</p></div></div>
+ <div class="panel"><h3>أسئلة تساعد على فهم السياق</h3><div id="patternQuestions" class="list"><p class="muted">ستظهر أسئلة مقترحة بحسب الملاحظات المسجلة.</p></div></div>
+ <p class="notice">تنبيه: النتائج وصفية وتعتمد على البيانات المدخلة فقط. لا تمثل تشخيصًا أو تقييمًا معياريًا، ولا ينبغي اتخاذ قرار مهم بشأن الطفل اعتمادًا عليها وحدها.</p>
+</section>
+<section id="impact" class="view">
+ <div class="section-title"><div><div class="eyebrow">نقيس التغير بالملاحظة لا بالانطباع</div><h2>مؤشر الأثر</h2></div><span class="badge">متابعة قبل / بعد</span></div>
+ <div class="feature-hero"><h3>هل أحدثت خطوة الدعم فرقًا؟</h3><p class="muted">سجّل مستوى ممارسة المهارة وفق ملاحظة الأسرة أو المعلمة، ثم أعد التسجيل بعد تطبيق خطوة دعم. المقياس وصفي من 1 إلى 5 وليس اختبارًا تشخيصيًا.</p></div>
+ <div class="panel"><h3>إضافة قياس جديد</h3><label class="muted">المهارة</label><select id="impactSkill" class="field"><option>التواصل</option><option>تنظيم الذات</option><option>حل المشكلات</option><option>المرونة والانتقال</option><option>المشاركة والتعاون</option><option>الاستقلالية</option><option>الانتباه والتذكر</option></select>
+ <label class="muted">مرحلة القياس</label><select id="impactStage" class="field"><option value="قبل">قبل تطبيق الدعم</option><option value="بعد">بعد تطبيق الدعم</option></select>
+ <label class="muted">مصدر الملاحظة</label><select id="impactSource" class="field"><option>الأسرة</option><option>المعلمة</option></select>
+ <label class="muted">مستوى ممارسة المهارة (1 إلى 5)</label><div class="muted">1 = يحتاج إلى دعم كبير · 5 = يمارسها باستقلالية أكبر في هذا السياق</div><input id="impactRating" class="field" type="range" min="1" max="5" value="3" oninput="document.getElementById('impactRatingValue').textContent=this.value"><strong id="impactRatingValue" style="color:var(--cyan)">3</strong>
+ <label class="muted">السياق أو وصف مختصر (اختياري)</label><textarea id="impactNote" class="field" placeholder="اكتب ما تمت ملاحظته دون أحكام أو أوصاف ثابتة للطفل"></textarea><button class="btn primary" onclick="saveImpact()">حفظ القياس</button></div>
+ <div class="panel"><h3>ملخص التغير المسجل</h3><div id="impactSummary"><p class="muted">أضف قياسات قبل وبعد لتظهر المقارنة.</p></div></div>
+ <div class="panel"><h3>سجل القياسات</h3><div id="impactHistory" class="list"></div></div>
+ <p class="notice">المقارنة لا تثبت أن النشاط وحده سبب التغير؛ فقد تتأثر الملاحظة بالسياق والوقت واختلاف الملاحظين. استخدمها للحوار والتخطيط، لا للحكم على الطفل.</p>
+</section>
+
+</main><footer class="footer">أثَر | مشروع تربوي تقني من فريق قدوة · نموذج توضيحي غير تشخيصي · تُحفظ البيانات محليًا على هذا الجهاز فقط</footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const defaults={stars:0,completed:[],emotions:[],observations:[],history:[],agreement:null};
+let data;try{data={...defaults,...JSON.parse(localStorage.getItem('atharData')||'{}')}}catch(e){data={...defaults}}
+data.completed=Array.isArray(data.completed)?data.completed:[];data.emotions=Array.isArray(data.emotions)?data.emotions:[];data.observations=Array.isArray(data.observations)?data.observations:[];data.history=Array.isArray(data.history)?data.history:[];data.impacts=Array.isArray(data.impacts)?data.impacts:[];data.stars=Number.isFinite(+data.stars)?+data.stars:0;
+function persist(){try{localStorage.setItem('atharData',JSON.stringify(data));}catch(e){console.warn('تعذر الحفظ المحلي',e)}refresh()}
+function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='finger')renderFinger();if(id==='bridge')renderBridge()}
+document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>show(b.dataset.view));
+const emotions=[['السعادة','😊','#20cbb8','طاقة مشرقة ومشاركة'],['الحزن','😢','#5389cf','قد نحتاج إلى قرب ووقت'],['الغضب','😠','#e47a66','يمكننا التوقف وأخذ مساحة'],['الخوف','😨','#9b8be0','نبحث عن الأمان خطوة خطوة'],['الدهشة','😮','#e8bd62','شيء جديد يستحق الاستكشاف'],['الاشمئزاز','🤢','#8cb879','يمكن التعبير عن عدم الارتياح'],['التعب','😴','#829cae','قد نحتاج إلى راحة']];
+let selectedEmotion=0;
+function selectEmotion(i){selectedEmotion=i;const e=emotions[i];$('face').textContent=e[1];$('emotionName').textContent=e[0];$('emotionNote').textContent=e[3];$('stage').style.setProperty('--emotion',e[2]);$('emotionRange').value=i;document.querySelectorAll('.emotion').forEach((b,n)=>b.classList.toggle('selected',n===i))}
+$('emotionList').innerHTML=emotions.map((e,i)=>`<button class="emotion ${i===0?'selected':''}" onclick="selectEmotion(${i})"><span>${e[1]}</span>${e[0]}</button>`).join('');
+$('emotionRange').oninput=e=>selectEmotion(+e.target.value);
+function saveEmotion(){data.emotions.push({name:emotions[selectedEmotion][0],situation:$('situation').value,note:$('mirrorNote').value,date:new Date().toLocaleDateString('ar-SA')});data.history.unshift({label:'اختيار شعور: '+emotions[selectedEmotion][0],date:new Date().toLocaleDateString('ar-SA')});data.stars+=1;persist();$('mirrorMsg').textContent='تم حفظ اختيارك بنجاح. شكرًا لأنك شاركتنا لحظتك 💠';$('mirrorNote').value=''}
+const games=[
+['اكتشف الشعور','اختر الشعور الذي يناسب الموقف','emotion','🪞','التواصل والتعبير'],
+['ماذا ستفعل؟','اختر طريقة مناسبة للتعامل مع موقف يومي','scenario','🧭','حل المشكلات'],
+['رتّب خطواتي','رتّب الخطوات لتصل إلى الهدف','order','🪜','التخطيط والتسلسل'],
+['طابق واكتشف','طابق كل رمز مع الكلمة المناسبة','match','🔗','الانتباه والتمييز'],
+['ذاكرة أثَر','تذكّر أماكن الرموز المتشابهة','memory','🧠','الذاكرة والانتباه'],
+['أكمل النمط','اكتشف العنصر الذي يكمل التسلسل','pattern','🔷','التفكير المنطقي'],
+['ساعد صديقك','اختر استجابة داعمة لصديق في موقف','help','🤝','التعاطف والتعاون'],
+['حكاية أثَر','اختر ما يمكن أن يحدث بعد ذلك','story','📖','التوقع والتعبير']];
+$('gameTiles').innerHTML=games.map((g,i)=>`<div class="tile" onclick="startGame(${i})"><div class="ico">${g[3]}</div><h3>${g[0]}</h3><p class="muted">${g[1]}</p><span class="badge">${data.completed.includes(i)?'مكتملة ✓':'ابدأ التجربة'}</span></div>`).join('');
+let currentGame=-1,step=0,matched=0,memFirst=null,memLock=false;
+function startGame(i){currentGame=i;step=0;matched=0;memFirst=null;$('gamePanel').classList.remove('hidden');$('gameTitle').textContent=games[i][0];$('gameDesc').textContent=games[i][1];$('gameFeedback').textContent='';drawGame();$('gamePanel').scrollIntoView({behavior:'smooth',block:'start'})}
+function closeGame(){$('gamePanel').classList.add('hidden')}
+function progress(p){$('gameProgress').style.width=p+'%'}
+function finishGame(msg='أحسنت! أكملت النشاط ⭐'){if(!data.completed.includes(currentGame)){data.completed.push(currentGame);data.stars+=3}data.history.unshift({label:'إكمال لعبة: '+games[currentGame][0],date:new Date().toLocaleDateString('ar-SA')});persist();$('gameFeedback').innerHTML='<span class="badge">+3 نجوم</span> '+msg+' 🎉';progress(100);$('gameArea').innerHTML='<div style="text-align:center;padding:25px"><div style="font-size:54px">🌟✨🌟</div><h3>إنجاز رائع!</h3><button class="btn primary" onclick="startGame(currentGame)">العب مرة أخرى</button></div>';$('gameTiles').innerHTML=games.map((g,i)=>`<div class="tile" onclick="startGame(${i})"><div class="ico">${g[3]}</div><h3>${g[0]}</h3><p class="muted">${g[1]}</p><span class="badge">${data.completed.includes(i)?'مكتملة ✓':'ابدأ التجربة'}</span></div>`).join('')}
+function drawGame(){progress(0);let a='';
+if(currentGame===0){let q=[['صديقك شاركك لعبته، ما الشعور الأقرب؟','السعادة',['السعادة','الغضب','التعب']],['ابتعدت عن أسرتك في مكان جديد، ماذا قد تشعر؟','الخوف',['الدهشة','الخوف','السعادة']],['انتهت لعبتك قبل أن تكملها، ما الشعور المحتمل؟','الحزن',['الحزن','الاشمئزاز','السعادة']]][step%3];a=`<h3>${q[0]}</h3>${q[2].map(x=>`<button class="choice" onclick="answer('${x.replace(/'/g,"\\\'")}','${q[1].replace(/'/g,"\\\'")}')">${x}</button>`).join('')}`}
+if(currentGame===1||currentGame===6){let qs=currentGame===1?['تريد لعبة يستخدمها صديقك الآن. ماذا يمكنك أن تفعل؟','انتظرت دورك طويلًا. ما خيارك؟']:['صديقك لم يجد قطعته في اللعبة. كيف تساعده؟','صديقك يريد الانضمام للعب. ماذا تقول؟'];let opts=currentGame===1?[['أطلب التبادل وأنتظر دوري','آخذها دون سؤال','أترك المكان غاضبًا'],['أستخدم وقت الانتظار في نشاط آخر','أدفع الآخرين','أصرخ']]:[['أساعده في البحث','أضحك عليه','أتجاهله'],['تعال نلعب معًا','لا تلعب','أخفي الأدوات']];a=`<h3>${qs[step%2]}</h3>${opts[step%2].map((x,j)=>`<button class="choice" onclick="nextGame('${x.replace(/'/g,"")}')">${x}</button>`).join('')}`}
+if(currentGame===2){let sets=[['أرتب أدواتي','أختار النشاط','أبدأ العمل'],['أغسل يدي','أجففهما','أستخدم الصابون']];let arr=sets[step%2];a=`<h3>اضغط الخطوات بالترتيب المناسب:</h3>${shuffle(arr.slice()).map(x=>`<button class="choice" onclick="orderPick('${x}')">${x}</button>`).join('')}<p id="orderStatus" class="notice"></p>`;window.orderTarget=arr;window.orderPicked=[]}
+if(currentGame===3){let pairs=[['🌱','نبتة'],['⭐','نجمة'],['💧','ماء'],['☀️','شمس']];a='<h3>اختر الرمز ثم الكلمة المطابقة:</h3>'+pairs.map((p,j)=>`<button class="choice" data-pair="${j}" onclick="matchPick(${j},0)">${p[0]}</button>`).join('')+'<br>'+pairs.map((p,j)=>`<button class="choice" data-pair="${j}" onclick="matchPick(${j},1)">${p[1]}</button>`).join('')}
+if(currentGame===4){let symbols=['🌙','⭐','🌸','🌙','🌸','⭐'];window.memCards=shuffle(symbols);window.memOpen=[];a='<h3>افتح بطاقتين وابحث عن زوج متشابه</h3>'+window.memCards.map((x,j)=>`<button class="choice" id="mem${j}" style="width:65px;height:65px;font-size:25px" onclick="memoryPick(${j})">❔</button>`).join('')}
+if(currentGame===5){let patterns=[['🔵','🟡','🔵','🟡','🔵'],['🌱','🌱','🌼','🌱','🌱']];let answers=[['🟡','🔵','🌱'],['🌼','🔵','🌱']];a=`<h3>ما العنصر التالي؟</h3><div style="font-size:32px;letter-spacing:8px">${patterns[step%2].join(' ') }　?</div>${answers[step%2].map((x,j)=>`<button class="choice" onclick="patternPick('${x}','${step%2===0?'🟡':'🌼'}')">${x}</button>`).join('')}`}
+if(currentGame===7){let qs=[['زرع سامي بذرة، ماذا يحتاج النبات لينمو؟',['ماء وضوء','حذاء','وسادة'],'ماء وضوء'],['بنت ليان برجًا فسقط، ماذا يمكن أن تفعل؟',['تجرب قاعدة أوسع','تتوقف عن المحاولة','تبعثر القطع'],'تجرب قاعدة أوسع']];let q=qs[step%2];a=`<h3>${q[0]}</h3>${q[1].map(x=>`<button class="choice" onclick="answer('${x}','${q[2]}')">${x}</button>`).join('')}`}
+$('gameArea').innerHTML=a}
+function answer(x,correct){if(x===correct){step++;if(step>=(currentGame===7?2:3))finishGame();else{progress(step/(currentGame===7?2:3)*100);$('gameFeedback').textContent='اختيار موفق! تابع 🌟';drawGame()}}else $('gameFeedback').textContent='جرّب التفكير مرة أخرى، لا توجد مشكلة في المحاولة.'}
+function nextGame(){step++;if(step>=2)finishGame();else{progress(50);drawGame()}}
+function orderPick(x){if(window.orderPicked.includes(x))return;window.orderPicked.push(x);let n=window.orderPicked.length;if(x!==window.orderTarget[n-1]){$('orderStatus').textContent='قريب! جرّب ترتيبًا آخر.';window.orderPicked=[];return}if(n===3)finishGame('رتّبت الخطوات بشكل رائع!');else $('orderStatus').textContent='خطوة صحيحة ✓'}
+function matchPick(j,type){window.matchSel=window.matchSel||{};window.matchSel[type]=j;if(window.matchSel[0]!==undefined&&window.matchSel[1]!==undefined){if(window.matchSel[0]===window.matchSel[1]){matched++;$('gameFeedback').textContent='مطابقة صحيحة ✓';if(matched===4)finishGame()}else $('gameFeedback').textContent='حاول مطابقة أخرى';window.matchSel={};progress(matched/4*100)}}
+function memoryPick(j){if(memLock||window.memOpen.includes(j))return;window.memOpen.push(j);$('mem'+j).textContent=window.memCards[j];if(window.memOpen.length===2){memLock=true;let [a,b]=window.memOpen;if(window.memCards[a]===window.memCards[b]){matched++;window.memOpen=[];memLock=false;progress(matched/3*100);if(matched===3)finishGame()}else setTimeout(()=>{ $('mem'+a).textContent='❔';$('mem'+b).textContent='❔';window.memOpen=[];memLock=false},700)}}
+function patternPick(x,c){if(x===c){step++;if(step===2)finishGame();else{progress(50);drawGame()}}else $('gameFeedback').textContent='لاحظ التكرار وحاول مجددًا.'}
+function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function addObservation(){let text=$('observation').value.trim();if(!text){alert('اكتب وصفًا مختصرًا للملاحظة أولًا.');return}data.observations.unshift({source:$('source').value,context:$('context').value,text,skill:$('skillTarget').value,date:new Date().toLocaleDateString('ar-SA')});data.history.unshift({label:'ملاحظة: '+$('skillTarget').value,date:new Date().toLocaleDateString('ar-SA')});$('observation').value='';persist();renderBridge()}
+function saveAgreement(){let goal=$('goal').value.trim();if(!goal){alert('اكتب الهدف المشترك.');return}data.agreement={goal,home:$('homeStep').value,school:$('schoolStep').value};persist();renderBridge()}
+function renderBridge(){$('observations').innerHTML=data.observations.length?data.observations.map(o=>`<div class="row"><div><b>${esc(o.source)} · ${esc(o.skill)}</b><div class="muted">${esc(o.context)} — ${esc(o.text)}</div></div><small class="muted">${esc(o.date)}</small></div>`).join(''):'<p class="muted">لا توجد ملاحظات بعد.</p>';if(data.agreement)$('agreementOut').innerHTML=`<div class="card"><b>الهدف:</b> ${esc(data.agreement.goal)}<p>المنزل: ${esc(data.agreement.home||'—')}</p><p>الروضة: ${esc(data.agreement.school||'—')}</p></div>`}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function recommend(){
+ const text=($('engineObservation').value+' '+$('engineBefore').value+' '+$('engineContext').value).toLowerCase();
+ const age=$('age').value,context=$('engineContext').value,frequency=$('engineFrequency').value,chosen=$('engineSkill').value;
+ if(!$('engineObservation').value.trim()){ $('recommendations').innerHTML='<div class="card warn">اكتب وصفًا قصيرًا للموقف أولًا حتى يتمكن المحرك من تحليله.</div>'; return; }
+ const rules=[
+  {skill:'التواصل',keys:['يطلب','طلب','يعبر','يتكلم','كلام','يشرح','يخبر','يستأذن','يقول','احتياج','لا يتحدث','لا يطلب'],why:'يتضمن الوصف مؤشرات مرتبطة بالتعبير عن الاحتياج أو تبادل الرسائل.'},
+  {skill:'تنظيم الذات',keys:['غضب','بكى','بكاء','انفعال','صراخ','ينزعج','انزعاج','ينتظر','انتظار','يهدأ','تهدئة','توتر'],why:'يتضمن الوصف موقفًا قد يستفيد فيه الطفل من دعم التهدئة والتوقف والاختيار.'},
+  {skill:'حل المشكلات',keys:['حل','مشكلة','سقط','تعطل','لم يستطع','لم يستطع','يحاول','محاولة','صعب','صعوبة','تركيب','بناء'],why:'يتضمن الوصف تحديًا أو مهمة يمكن دعم الطفل في تجزئتها وتجريب حلول لها.'},
+  {skill:'المرونة',keys:['انتقال','ينتقل','انتهى','تغيير','تبديل','مفاجئ','توقف النشاط','ترتيب الأدوات','نشاط آخر'],why:'يرتبط الوصف بالتغيير أو الانتقال بين الأنشطة والاستعداد له.'},
+  {skill:'التعاون',keys:['صديق','أصدقاء','مشاركة','يتشارك','دور','أدوار','اللعب الجماعي','اللعب مع','يأخذ','أخذ اللعبة','يتبادل'],why:'يرتبط الوصف بالتفاعل مع الآخرين أو تبادل الأدوار والمواد.'},
+  {skill:'الاستقلالية',keys:['مساعدة','يساعده','اعتماد','بمفرده','وحده','ارتداء','غسل','ترتيب','يبدأ','اختيار'],why:'قد يشير الوصف إلى فرصة لدعم أداء خطوات يومية باستقلالية تدريجية.'},
+  {skill:'الانتباه',keys:['ينتبه','انتباه','يتشتت','تشتت','ينسى','تعليمات','يكمل','يركز','تركيز'],why:'يتضمن الوصف مؤشرات مرتبطة بمتابعة التعليمات أو الاستمرار في المهمة.'}
+ ];
+ const scores=rules.map(r=>({...r,score:r.keys.reduce((n,k)=>n+(text.includes(k)?1:0),0)})).sort((a,b)=>b.score-a.score);
+ let skill=chosen==='auto'?(scores[0].score?scores[0].skill:({ 'اللعب الجماعي':'التعاون','الانتقال بين الأنشطة':'المرونة','الانتظار ومشاركة الأدوات':'تنظيم الذات','التعبير عن الاحتياج':'التواصل','مهمة جديدة':'حل المشكلات','وقت الوجبة':'الاستقلالية'}[context]||'الانتباه')):chosen;
+ const reasons={
+ 'التواصل':['استخدم صورة أو خيارين واضحين ليختار الطفل بينهما، ثم امنحه وقتًا كافيًا للرد.','نمذج عبارة قصيرة مرتبطة بالموقف مثل: «أحتاج مساعدة» أو «هل يمكنني المشاركة؟».'],
+ 'تنظيم الذات':['سمِّ ما يحدث بهدوء، ووفّر مساحة آمنة قصيرة للتوقف دون لوم أو استعجال.','درّب الطفل في وقت هادئ على اختيار استراتيجية بسيطة: تنفّس هادئ، أو طلب المساعدة، أو استراحة قصيرة.'],
+ 'حل المشكلات':['قسّم المهمة إلى خطوتين أو ثلاث، واسأل: «ما الشيء الذي يمكن أن نجربه؟».','اعرض خيارين آمنين، واسمح للطفل بتجربة الحل ثم الحديث عما نجح.'],
+ 'المرونة':['قدّم تنبيهًا مسبقًا قبل التغيير باستخدام عبارة ثابتة أو صورة للنشاط القادم.','استخدم انتقالًا تدريجيًا: إنهاء خطوة، ثم ترتيب الأدوات، ثم بدء النشاط التالي.'],
+ 'التعاون':['ابدأ بنشاط قصير يتطلب تبادل الأدوار مع شخص واحد ثم وسّع المشاركة تدريجيًا.','استخدم تذكيرًا بصريًا أو لفظيًا بسيطًا مثل: «دوري ثم دورك»، وامدح السلوك المحدد.'],
+ 'الاستقلالية':['جهّز الأدوات في مكان واضح، واطلب من الطفل تنفيذ خطوة واحدة بنفسه.','قدّم أقل قدر ممكن من المساعدة، وانتظر قبل التدخل، ثم زد الخطوات تدريجيًا.'],
+ 'الانتباه':['قدّم تعليمات قصيرة من خطوة واحدة وقلّل المشتتات القريبة.','حوّل المهمة إلى نشاط قصير محدد البداية والنهاية، ثم زد مدته تدريجيًا بحسب استجابة الطفل.']};
+ const ageTips=age==='3–4'?'لهذا العمر: اجعل النشاط قصيرًا، واعتمد على الصور والنمذجة واللعب المباشر.':age==='4–5'?'لهذا العمر: أضف اختيارًا بين بديلين، واطلب من الطفل وصف خطوة واحدة أو توقع ما سيحدث.':'لهذا العمر: شجّع الطفل على اقتراح حل أو ترتيب الخطوات، مع بقاء الدعم متاحًا عند الحاجة.';
+ const contextTips={'اللعب الجماعي':'في اللعب الجماعي، ابدأ بمشاركة قصيرة ومنظمة ثم زد مدة التبادل تدريجيًا.','الانتقال بين الأنشطة':'في الانتقال، وضّح ما سينتهي وما سيبدأ، واستخدم إشارة متكررة يمكن توقعها.','مهمة جديدة':'في المهمة الجديدة، اعرض نموذجًا بسيطًا ثم اترك مساحة للمحاولة.','الانتظار ومشاركة الأدوات':'في الانتظار، استخدم دورًا واضحًا أو مؤقتًا بصريًا، ووفر نشاطًا هادئًا قصيرًا أثناء الانتظار.','التعبير عن الاحتياج':'في التعبير عن الاحتياج، وفّر كلمات أو صورًا بديلة واحتفِ بمحاولة التواصل.','وقت الوجبة':'في وقت الوجبة، حافظ على روتين واضح وخيارات مناسبة وآمنة لعمر الطفل.','سياق آخر':'اربط الدعم بتفاصيل الموقف الفعلية، ولا تعمم من واقعة واحدة.'};
+ const score=scores.find(x=>x.skill===skill)?.score||0;
+ const confidence=chosen!=='auto'?'مهارة اختارها المستخدم':score>=2?'مؤشرات لغوية متعددة':score===1?'مؤشر لغوي أولي':'ترشيح مبدئي بحسب السياق';
+ const repeatText=frequency==='مرة واحدة'?'هذه ملاحظة واحدة؛ لا تكفي لاستنتاج نمط متكرر.':frequency==='مرتين أو ثلاثًا'?'سجّل السياق في كل مرة للتحقق مما إذا كانت الظروف متشابهة.':'قارن المواقف المختلفة قبل اعتبارها نمطًا؛ فقد تختلف الأسباب والسياقات.';
+ const safe=esc($('engineObservation').value.trim()),before=esc($('engineBefore').value.trim()||'لم يحدد');
+ window.lastAtharAnalysis={skill,context,age,frequency,text:$('engineObservation').value.trim(),before,saved:false};
+ $('recommendations').innerHTML=`<div class="card"><span class="badge">${esc(age)} سنوات</span><span class="tag">${esc(confidence)}</span><h3>المهارة المقترحة: ${esc(skill)}</h3><div class="insight"><b>ما الذي استند إليه المحرك؟</b><p>${esc(chosen==='auto'?(scores.find(x=>x.skill===skill)?.why||'لم تظهر كلمات مفتاحية كافية؛ تم استخدام السياق لاختيار نقطة بداية للملاحظة.'): 'تم اعتماد المهارة التي اخترتها لاستكشاف الموقف.')}</p><p class="muted">السياق: ${esc(context)} · ما سبق الموقف: ${before}</p></div><h4>مسار دعم مقترح</h4><p>١. ${esc(reasons[skill][0])}</p><p>٢. ${esc(reasons[skill][1])}</p><div class="insight">${esc(contextTips[context]||contextTips['سياق آخر'])}<br>${esc(ageTips)}</div><p class="notice">${esc(repeatText)}</p><p class="notice">ابدأ بخطوة واحدة، وراقب استجابة الطفل في أكثر من مناسبة. إذا استمرت صعوبة مؤثرة أو كان هناك قلق على سلامته، ناقش الملاحظات مع مختص مؤهل.</p><button class="btn primary" onclick="saveEngineObservation()">احفظ التحليل في سجل الملاحظات</button><button class="btn" onclick="show('impact')">انتقل إلى قياس الأثر</button></div>`;
+}
+function saveEngineObservation(){const a=window.lastAtharAnalysis;if(!a||a.saved)return;a.saved=true;data.observations.unshift({source:'محرك أثَر',context:a.context,text:a.text+' | ما سبق الموقف: '+a.before,skill:a.skill,date:new Date().toLocaleDateString('ar-SA'),age:a.age,frequency:a.frequency});data.history.unshift({label:'تحليل موقف: '+a.skill,date:new Date().toLocaleDateString('ar-SA')});persist();renderBridge();renderPatterns();const b=document.querySelector('#recommendations .btn.primary');if(b)b.textContent='تم حفظ التحليل ✓';alert('حُفظت الملاحظة والتحليل في سجل أثَر.');}
+
+function renderFinger(){$('fCompleted').textContent=data.completed.length;$('fEmotions').textContent=data.emotions.length;$('fStars').textContent=data.stars;let counts={};data.completed.forEach(i=>counts[games[i][4]]=(counts[games[i][4]]||0)+1);data.observations.forEach(o=>counts[o.skill]=(counts[o.skill]||0)+1);$('skills').innerHTML=Object.keys(counts).length?Object.entries(counts).map(([k,v])=>`<div class="card"><b>${esc(k)}</b><div class="progress"><i style="width:${Math.min(100,v*25)}%"></i></div><span class="muted">${v} تسجيل/نشاط</span></div>`).join(''):'<p class="muted">ستظهر المهارات بعد تجربة الألعاب أو إضافة الملاحظات.</p>';$('history').innerHTML=data.history.length?data.history.slice(0,20).map(x=>`<div class="row"><span>${esc(x.label)}</span><small class="muted">${esc(x.date)}</small></div>`).join(''):'<p class="muted">ابدأ رحلتك لتظهر الأنشطة هنا.</p>';$('chart').innerHTML=Array.from({length:7},(_,i)=>{let n=data.history.slice(i,i+1).length;return `<div class="bar" style="height:${n?40+i*8:5}px"><small>${i+1}</small></div>`}).join('')}
+function refresh(){$('stars').textContent=data.stars;$('completed').textContent=data.completed.length;$('records').textContent=data.emotions.length;$('level').textContent=1+Math.floor(data.stars/10);renderFinger()}
+refresh();renderBridge();
+
+// بيانات الميزات الجديدة
+ data.impacts = Array.isArray(data.impacts) ? data.impacts : [];
+ data.observations = Array.isArray(data.observations) ? data.observations : [];
+ data.emotions = Array.isArray(data.emotions) ? data.emotions : [];
+ const oldShow = show;
+ show = function(id){oldShow(id);if(id==='patterns')renderPatterns();if(id==='impact')renderImpact();};
+ // حماية عرض الملاحظات من إدخال HTML غير موثوق
+ renderBridge = function(){
+  $('observations').innerHTML=data.observations.length?data.observations.map(o=>`<div class="row"><div><b>${esc(o.source)} · ${esc(o.skill)}</b><div class="muted">${esc(o.context)} — ${esc(o.text)}</div></div><small class="muted">${esc(o.date)}</small></div>`).join(''):'<p class="muted">لا توجد ملاحظات بعد.</p>';
+  if(data.agreement)$('agreementOut').innerHTML=`<div class="card"><b>الهدف:</b> ${esc(data.agreement.goal)}<p>المنزل: ${esc(data.agreement.home||'—')}</p><p>الروضة: ${esc(data.agreement.school||'—')}</p></div>`;
+ };
+ function renderPatterns(){
+  const obs=data.observations||[], bySkill={},byContext={},bySource={};
+  obs.forEach(o=>{bySkill[o.skill]=(bySkill[o.skill]||0)+1;byContext[o.context]=(byContext[o.context]||0)+1;bySource[o.source]=(bySource[o.source]||0)+1});
+  const repeated=Object.entries(byContext).filter(x=>x[1]>=2).sort((a,b)=>b[1]-a[1]);
+  $('pTotal').textContent=obs.length;$('pSkills').textContent=Object.keys(bySkill).length;$('pContexts').textContent=repeated.length;
+  let html='';
+  if(!obs.length){html='<p class="muted">لا توجد بيانات كافية بعد. أضف ملاحظات من قسم «جسر الأسرة والروضة».</p>'}
+  else{
+   html+=`<div class="insight"><b>توزيع مصادر الملاحظة</b><p class="muted">${Object.entries(bySource).map(([k,v])=>`${esc(k)}: ${v}`).join(' · ')||'لا يوجد'}</p></div>`;
+   html+=`<div class="insight"><b>المهارات الأكثر ورودًا</b><p>${Object.entries(bySkill).sort((a,b)=>b[1]-a[1]).slice(0,4).map(([k,v])=>`<span class="tag">${esc(k)} · ${v}</span>`).join(' ')}</p></div>`;
+   if(repeated.length) repeated.forEach(([k,v])=>html+=`<div class="insight"><b class="good">تكرار ملحوظ في السياق: ${esc(k)}</b><p class="muted">ورد هذا السياق في ${v} ملاحظات. راجع الظروف السابقة للموقف وما الذي ساعد الطفل في كل مرة.</p></div>`);
+   else html+='<div class="insight"><b>لا يظهر تكرار واضح حتى الآن</b><p class="muted">تحتاج اللوحة إلى مزيد من الملاحظات قبل عرض نمط متكرر. لا يعني ذلك عدم وجود نمط.</p></div>';
+  }
+  $('patternResults').innerHTML=html;
+  const qs=[];
+  if(repeated.length) qs.push(`ما العناصر المشتركة في سياق «${repeated[0][0]}»؟ وهل يتغير الموقف باختلاف الوقت أو المكان؟`);
+  const top=Object.entries(bySkill).sort((a,b)=>b[1]-a[1])[0];if(top)qs.push(`ما الفرص اليومية التي تتيح للطفل ممارسة مهارة «${top[0]}» بطريقة ممتعة وتدريجية؟`);
+  if((bySource['الأسرة']||0)!==(bySource['المعلمة']||0))qs.push('هل يمكن استكمال الملاحظات من الطرف الآخر للحصول على صورة أكثر توازنًا؟');
+  if(!qs.length)qs.push('ما الذي سبق الموقف؟ وما الاستجابة التي ساعدت؟ وما التغيير الصغير الذي يمكن تجربته؟');
+  $('patternQuestions').innerHTML=qs.map(q=>`<div class="row">${esc(q)}</div>`).join('');
+ }
+ function saveImpact(){
+  const skill=$('impactSkill').value,stage=$('impactStage').value,source=$('impactSource').value,rating=Math.max(1,Math.min(5,+$('impactRating').value||3)),note=$('impactNote').value.trim();
+  data.impacts.unshift({skill,stage,source,rating,note,date:new Date().toLocaleDateString('ar-SA'),stamp:Date.now()});
+  data.history.unshift({label:`قياس ${stage}: ${skill} (${rating}/5)`,date:new Date().toLocaleDateString('ar-SA')});
+  $('impactNote').value='';persist();renderImpact();
+ }
+ function renderImpact(){
+  const records=(data.impacts||[]).filter(x=>x&&typeof x==='object');
+  const groups=[...new Set(records.map(x=>`${String(x.skill||'مهارة غير محددة')}||${String(x.source||'مصدر غير محدد')}`))];
+  if(!records.length){$('impactSummary').innerHTML='<p class="muted">لا توجد قياسات بعد.</p>';}
+  else{
+   $('impactSummary').innerHTML=groups.map(key=>{
+    const [skill,source]=key.split('||');
+    const arr=records.filter(x=>String(x.skill||'مهارة غير محددة')===skill&&String(x.source||'مصدر غير محدد')===source);
+    const before=arr.find(x=>x.stage==='قبل'),after=arr.find(x=>x.stage==='بعد');
+    let result='سُجل قياس واحد؛ أضف القياس المقابل من المصدر نفسه للمقارنة.';
+    if(before&&after){const b=Math.max(1,Math.min(5,Number(before.rating)||1)),a=Math.max(1,Math.min(5,Number(after.rating)||1)),d=a-b;result=d>0?`ارتفع التقدير الوصفي بمقدار ${d} درجات.`:d<0?`انخفض التقدير الوصفي بمقدار ${Math.abs(d)} درجات؛ راجع اختلاف السياق وما يحتاجه الطفل.`:'لم يتغير التقدير الوصفي بين القياسين.';}
+    return `<div class="insight"><b>${esc(skill)} · ${esc(source)}</b><p class="muted">قبل: ${before?esc(before.rating)+'/5':'—'} · بعد: ${after?esc(after.rating)+'/5':'—'}</p><p>${esc(result)}</p></div>`;
+   }).join('');
+  }
+  $('impactHistory').innerHTML=records.length?records.slice(0,20).map(x=>`<div class="row"><div><b>${esc(x.skill||'—')} · ${esc(x.stage||'—')}</b><div class="muted">${esc(x.source||'—')} · ${esc(x.rating??'—')}/5 ${x.note?'· '+esc(x.note):''}</div></div><small class="muted">${esc(x.date||'—')}</small></div>`).join(''):'<p class="muted">لا توجد قياسات مسجلة.</p>';
+ }
+ // تصدير نسخة احتياطية محلية واستيرادها على جهاز آخر؛ لا يوجد إرسال تلقائي للخادم.
+ function exportAthar(){const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='athar-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+ function resetAthar(){if(!confirm('سيتم مسح سجلات أثَر المحفوظة على هذا الجهاز فقط. هل تريد المتابعة؟'))return;data={...defaults,completed:[],emotions:[],observations:[],history:[],impacts:[],agreement:null};try{localStorage.removeItem('atharData')}catch(e){}location.reload()}
+ function importAthar(input){const f=input.files&&input.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const x=JSON.parse(r.result);if(!x||typeof x!=='object'||!Array.isArray(x.observations)||!Array.isArray(x.completed))throw Error();if(!confirm('سيتم استبدال البيانات الحالية بالنسخة المستوردة. هل تريد المتابعة؟'))return;data={...defaults,...x,impacts:Array.isArray(x.impacts)?x.impacts:[]};persist();renderBridge();renderPatterns();renderImpact();alert('تم استيراد النسخة بنجاح.')}catch(e){alert('تعذر قراءة الملف. تأكد أنه نسخة احتياطية صحيحة من أثَر.')}};r.readAsText(f)}
+ // إضافة أدوات النسخ الاحتياطي إلى التذييل
+ document.querySelector('.footer').innerHTML='أثَر | فريق قدوة · نسخة الهاكاثون التجريبية · للعرض والاختبار وليست أداة تشخيصية · تُحفظ البيانات محليًا على هذا الجهاز فقط.<br><button class="small-btn" onclick="exportAthar()">تصدير نسخة احتياطية</button><button class="small-btn" onclick="resetAthar()">مسح بيانات هذا الجهاز</button><label class="small-btn" style="cursor:pointer">استيراد نسخة<input type="file" accept="application/json" onchange="importAthar(this)" hidden></label><p class="muted">لا تدخِل اسم الطفل الكامل أو بيانات تعريفية حساسة. لمشاركة البيانات بين الأسرة والروضة في هذه النسخة، استخدم التصدير والاستيراد يدويًا وبموافقة ولي الأمر.</p>';
+ renderPatterns();renderImpact();
+
+
+const roleViews={child:['home','mirror','games'],parent:['home','mirror','games','finger','bridge','engine','patterns','impact'],teacher:['home','finger','bridge','engine','patterns','impact'],admin:['home','finger','patterns','impact']};
+let role='parent';
+data.consent=!!data.consent;data.childId=data.childId||'طفل-'+Math.random().toString(36).slice(2,6).toUpperCase();
+function toast(t){const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),2200)}
+const _show=show;show=function(id){if(!roleViews[role].includes(id)){toast('هذا القسم غير متاح لدورك');return}_show(id)};
+document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>show(b.dataset.view));
+function setRole(r){role=r;document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('hidden',!roleViews[r].includes(b.dataset.view)));show('home');toast('تم التبديل إلى دور العرض')}
+const _persist=persist;persist=function(){if(!data.consent){toast('يلزم موافقة ولي الأمر لحفظ السجلات');showConsent();refresh();return}_persist()};
+function showConsent(){$('consentChk').checked=data.consent;$('consent').classList.remove('hidden')}
+function giveConsent(){if(!$('consentChk').checked){toast('يرجى تأكيد الموافقة أولًا');return}data.consent=true;$('consent').classList.add('hidden');_persist();toast('تم تسجيل الموافقة')}
+function seedDemo(){if(!data.consent){showConsent();return}const d=new Date().toLocaleDateString('ar-SA');[['السعادة','مشاركة لعبة مع صديق'],['الغضب','انتظار الدور'],['الدهشة','نشاط جديد في الروضة']].forEach(x=>{data.emotions.push({name:x[0],situation:'[تجريبي] '+x[1],note:'',date:d});data.history.unshift({label:'[تجريبي] اختيار شعور: '+x[0],date:d})});persist();toast('أُضيفت بيانات اصطناعية موسومة [تجريبي]')}
+function clearDemo(){data.emotions=data.emotions.filter(e=>!String(e.situation).startsWith('[تجريبي]'));data.history=data.history.filter(h=>!String(h.label).startsWith('[تجريبي]'));persist();toast('أُزيلت البيانات التجريبية')}
+$('childId').textContent='المعرّف الرمزي: '+data.childId;setRole('parent');if(!data.consent)showConsent();
+
+
+/* طبقة تحسينات نهائية: تبقى النسخة نموذجًا محليًا تجريبيًا */
+(function(){
+  // لا تسمح لبيانات مستوردة غير سليمة بتعطيل الواجهة.
+  function normalizeData(){
+    data.completed=(Array.isArray(data.completed)?data.completed:[]).filter(i=>Number.isInteger(i)&&i>=0&&i<games.length);
+    data.emotions=Array.isArray(data.emotions)?data.emotions.filter(x=>x&&typeof x==='object').slice(0,2000):[];
+    data.observations=Array.isArray(data.observations)?data.observations.filter(x=>x&&typeof x==='object').slice(0,2000):[];
+    data.history=Array.isArray(data.history)?data.history.filter(x=>x&&typeof x==='object').slice(0,3000):[];
+    data.impacts=Array.isArray(data.impacts)?data.impacts.filter(x=>x&&typeof x==='object').slice(0,2000):[];
+    data.stars=Math.max(0,Number(data.stars)||0);
+    data.childId=typeof data.childId==='string'?data.childId:'طفل-'+Math.random().toString(36).slice(2,6).toUpperCase();
+  }
+  normalizeData();
+
+  // تحديث بطاقة الخصوصية لتوضيح حدود النسخة التجريبية بدقة.
+  const consentText=document.querySelector('#consent .card .muted');
+  if(consentText) consentText.textContent='تُحفظ السجلات في مساحة التخزين المحلية للمتصفح على هذا الجهاز فقط. هذه النسخة لا توفر حسابات مستخدمين أو تشفيرًا أو مشاركة مباشرة مع الروضة. استخدموا بيانات تجريبية أثناء العرض، ولا تدخلوا أسماء الأطفال أو معلوماتهم الحساسة. يمكن حذف السجلات من هذا الجهاز في أي وقت.';
+  const consentLabel=document.querySelector('#consent label');
+  if(consentLabel) consentLabel.lastChild.textContent=' أوافق، بصفتي ولي الأمر، على حفظ السجلات محليًا على هذا الجهاز لاستخدامها في المتابعة التربوية.';
+  const roleNote=document.querySelector('#rolebar .muted');
+  if(roleNote) roleNote.textContent='نموذج تجريبي محلي؛ تبديل الأدوار للعرض فقط ولا يمثل تسجيل دخول أو صلاحيات آمنة.';
+
+  // تهيئة بطاقات المطابقة لمنع احتساب الزوج نفسه أكثر من مرة.
+  let atharMatchedPairs=new Set();
+  const originalStartGame=startGame;
+  startGame=function(i){atharMatchedPairs=new Set();window.matchSel={};originalStartGame(i)};
+  matchPick=function(j,type){
+    window.matchSel=window.matchSel||{};
+    window.matchSel[type]=j;
+    if(window.matchSel[0]===undefined||window.matchSel[1]===undefined)return;
+    const a=window.matchSel[0],b=window.matchSel[1];
+    if(a===b&&!atharMatchedPairs.has(a)){
+      atharMatchedPairs.add(a);matched=atharMatchedPairs.size;
+      $('gameFeedback').textContent='مطابقة صحيحة ✓';
+      progress(matched/4*100);
+      document.querySelectorAll(`#gameArea [data-pair="${a}"]`).forEach(btn=>{btn.disabled=true;btn.setAttribute('aria-pressed','true');btn.style.opacity='.55';btn.style.cursor='default';});
+      if(matched===4)finishGame('أكملت جميع المطابقات بشكل رائع!');
+    }else if(a!==b){$('gameFeedback').textContent='ليستا زوجًا متطابقًا؛ جرّب مرة أخرى.';}
+    else $('gameFeedback').textContent='هذا الزوج احتُسب بالفعل؛ اختر زوجًا آخر.';
+    window.matchSel={};
+  };
+
+  // في لعبتي المواقف، تُقيّم الاستجابة بدل الانتقال تلقائيًا مهما كان الاختيار.
+  nextGame=function(choice){
+    const expected=currentGame===1
+      ? ['أطلب التبادل وأنتظر دوري','أستخدم وقت الانتظار في نشاط آخر']
+      : ['أساعده في البحث','تعال نلعب معًا'];
+    const correct=choice===expected[step%2];
+    if(correct){$('gameFeedback').textContent='استجابة داعمة ومناسبة للموقف ✓';step++;if(step>=2)finishGame('اخترت استجابات داعمة في الموقفين!');else{progress(50);drawGame();}}
+    else $('gameFeedback').textContent='فكّر في خيار يحافظ على سلامة الآخرين واحترام دورهم، ثم جرّب مرة أخرى.';
+  };
+
+  // بيانات عرض اصطناعية تغطي الرحلة كاملة، مع وسم واضح يسهل حذفها.
+  seedDemo=function(){
+    if(!data.consent){showConsent();return;}
+    if(data.observations.some(x=>x.demo)||data.impacts.some(x=>x.demo)){toast('البيانات التجريبية محمّلة بالفعل؛ أزلها أولًا قبل إعادة التحميل.');return;}
+    const d=new Date().toLocaleDateString('ar-SA');
+    data.emotions.push({name:'السعادة',situation:'[تجريبي] مشاركة لعبة مع صديق',note:'',date:d,demo:true});
+    data.emotions.push({name:'التردد',situation:'[تجريبي] الانتقال إلى نشاط جديد',note:'',date:d,demo:true});
+    data.observations.unshift(
+      {source:'الأسرة',context:'اللعب الجماعي',text:'[تجريبي] انتظر الطفل دوره بعد تذكير بصري بسيط.',skill:'المشاركة والتعاون',date:d,demo:true},
+      {source:'المعلمة',context:'اللعب الجماعي',text:'[تجريبي] شارك الطفل الأدوات مع زميله خلال النشاط.',skill:'المشاركة والتعاون',date:d,demo:true},
+      {source:'الأسرة',context:'الانتقال بين الأنشطة',text:'[تجريبي] ساعده التنبيه المسبق على الانتقال بهدوء.',skill:'المرونة والانتقال',date:d,demo:true}
+    );
+    data.impacts.unshift(
+      {skill:'المشاركة والتعاون',stage:'قبل',source:'الأسرة',rating:2,note:'[تجريبي] يحتاج إلى تذكير بالدور.',date:d,stamp:Date.now()-86400000,demo:true},
+      {skill:'المشاركة والتعاون',stage:'بعد',source:'الأسرة',rating:4,note:'[تجريبي] بادر بتبادل الأدوات في موقف آخر.',date:d,stamp:Date.now(),demo:true}
+    );
+    data.agreement={goal:'[تجريبي] ممارسة تبادل الأدوار في نشاط قصير',home:'لعبة تبادل أدوار لمدة خمس دقائق.',school:'تذكير بصري: دوري ثم دورك.',demo:true};
+    data.history.unshift(
+      {label:'[تجريبي] ملاحظة الأسرة: المشاركة والتعاون',date:d,demo:true},
+      {label:'[تجريبي] ملاحظة المعلمة: المشاركة والتعاون',date:d,demo:true},
+      {label:'[تجريبي] قياس قبل وبعد: المشاركة والتعاون',date:d,demo:true}
+    );
+    persist();renderBridge();renderPatterns();renderImpact();toast('تم تحميل سيناريو تجريبي متكامل في أقسام أثَر');
+  };
+  clearDemo=function(){
+    if(!confirm('سيتم حذف جميع السجلات الموسومة كتجريبية فقط. متابعة؟'))return;
+    data.emotions=data.emotions.filter(x=>!x.demo);
+    data.observations=data.observations.filter(x=>!x.demo);
+    data.impacts=data.impacts.filter(x=>!x.demo);
+    data.history=data.history.filter(x=>!x.demo);
+    if(data.agreement&&data.agreement.demo)data.agreement=null;
+    persist();renderBridge();renderPatterns();renderImpact();toast('تمت إزالة بيانات العرض التجريبية');
+  };
+
+  // تحقق أوضح من ملف النسخة الاحتياطية قبل استبدال بيانات الجهاز.
+  importAthar=function(input){
+    const f=input.files&&input.files[0];if(!f)return;
+    if(f.size>2*1024*1024){alert('حجم النسخة أكبر من الحد المسموح (2MB).');input.value='';return;}
+    const r=new FileReader();
+    r.onload=()=>{try{
+      const x=JSON.parse(r.result);
+      if(!x||typeof x!=='object'||!Array.isArray(x.observations)||!Array.isArray(x.completed)||!Array.isArray(x.emotions)||!Array.isArray(x.history))throw Error('invalid');
+      if(!confirm('سيتم استبدال البيانات الحالية بالنسخة المستوردة. هل تريد المتابعة؟'))return;
+      data={...defaults,...x,impacts:Array.isArray(x.impacts)?x.impacts:[]};normalizeData();
+      data.consent=true;persist();renderBridge();renderPatterns();renderImpact();
+      $('childId').textContent='المعرّف الرمزي: '+data.childId;alert('تم استيراد النسخة بنجاح.');
+    }catch(e){alert('تعذر قراءة الملف. تأكد أنه ملف JSON صادر من أثَر.');}finally{input.value='';}};
+    r.readAsText(f);
+  };
+
+  // عرض توضيح أن القياسات وصفية وليست دليلًا سببيًا.
+  const impactPanel=document.querySelector('#impact .feature-hero');
+  if(impactPanel&&!impactPanel.querySelector('.notice-box')){
+    const n=document.createElement('div');n.className='notice-box';
+    n.innerHTML='<strong>طريقة الاستخدام:</strong> سجّل ملاحظة قبل خطوة الدعم، ثم سجّل ملاحظة أخرى بعد تطبيقها في سياق قريب. حاول أن يكون مصدر الملاحظة والسياق متقاربين؛ فالفرق المسجل وصف للملاحظة وليس إثباتًا أن النشاط وحده سبّب التغير.';
+    impactPanel.appendChild(n);
+  }
+
+  // تحديث نص الرسم ليطابق ما يعرضه فعليًا.
+  const chartHeading=document.querySelector('#finger .panel:nth-of-type(3) h3');
+  if(chartHeading)chartHeading.textContent='تسلسل آخر 7 سجلات في الرحلة';
+
+  // إبقاء التنقل متوافقًا مع الدور المختار، مع تحديث الواجهة عند التبديل.
+  setRole('parent');
+  if(!data.consent)showConsent();
+  refresh();renderBridge();renderPatterns();renderImpact();
+})();
+</script></body></html>
